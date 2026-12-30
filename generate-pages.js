@@ -40,5 +40,8 @@ for(let i=0;i<areas.length;i++){
 }
 fs.mkdirSync(path.join(out,'areas'),{recursive:true});
 fs.writeFileSync(path.join(out,'areas','index.html'),'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Noida Service Areas | Kitchen Chimney Solution</title><style>body{font:16px Arial;max-width:1000px;margin:40px auto;padding:0 18px;color:#17233b}a{display:inline-block;margin:7px;padding:8px;background:#f5f7fb;border-radius:7px;color:#17233b;text-decoration:none}h1{color:#101c35}</style><h1>Noida service areas</h1><p>Browse locality-wise chimney and kitchen appliance service enquiry pages.</p>'+areas.map(a=>'<a href="/noida/'+a.slug+'/">'+safe(a.name)+'</a>').join('')+'</html>');
-fs.writeFileSync(path.join(out,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'<url><loc>'+u+'</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>').join('\n')+'\n</urlset>');
+if(base){
+ fs.writeFileSync(path.join(out,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'<url><loc>'+u+'</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>').join('\n')+'\n</urlset>');
+ fs.writeFileSync(path.join(out,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n');
+}else{fs.writeFileSync(path.join(out,'robots.txt'),'User-agent: *\nAllow: /\n');}
 console.log('Generated '+areas.length+' locality pages');
