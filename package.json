@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "build": "node generate-pages.js"
+  },
+  "private": true
+}
