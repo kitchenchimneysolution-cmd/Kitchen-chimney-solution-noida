@@ -26,7 +26,7 @@ const serviceTips=[
  'If a burner flame looks abnormal or you smell gas, turn off the appliance and gas supply if safe, ventilate the area, avoid switches/flames and contact the gas supplier or emergency service.'
 ];
 const rawBase=process.env.SITE_URL||process.env.VERCEL_PROJECT_PRODUCTION_URL||process.env.VERCEL_URL||'';
-const base=rawBase?(rawBase.startsWith('http')?rawBase:'https://'+rawBase).replace(/\\/$/,''):'';
+const base=rawBase?(rawBase.startsWith('http')?rawBase:'https://'+rawBase).replace(/\/$/,''):'';
 const urls=base?[base+'/',base+'/areas/']:[];
 for(let i=0;i<areas.length;i++){
  const a=areas[i],name=safe(a.name),dir=path.join(out,'noida',a.slug);fs.mkdirSync(dir,{recursive:true});
