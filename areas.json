@@ -1,0 +1,1182 @@
+[
+  {
+    "name": "Sector 1",
+    "slug": "sector-1",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 2",
+    "slug": "sector-2",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 3",
+    "slug": "sector-3",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 4",
+    "slug": "sector-4",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 5",
+    "slug": "sector-5",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 6",
+    "slug": "sector-6",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 7",
+    "slug": "sector-7",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 8",
+    "slug": "sector-8",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 9",
+    "slug": "sector-9",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 10",
+    "slug": "sector-10",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 11",
+    "slug": "sector-11",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 12",
+    "slug": "sector-12",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 14",
+    "slug": "sector-14",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 15",
+    "slug": "sector-15",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 15A",
+    "slug": "sector-15a",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 16",
+    "slug": "sector-16",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 16A",
+    "slug": "sector-16a",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 17",
+    "slug": "sector-17",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 18",
+    "slug": "sector-18",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 19",
+    "slug": "sector-19",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 20",
+    "slug": "sector-20",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 21",
+    "slug": "sector-21",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 22",
+    "slug": "sector-22",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 23",
+    "slug": "sector-23",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 24",
+    "slug": "sector-24",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 25",
+    "slug": "sector-25",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 25A",
+    "slug": "sector-25a",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 26",
+    "slug": "sector-26",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 27",
+    "slug": "sector-27",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 28",
+    "slug": "sector-28",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 29",
+    "slug": "sector-29",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 30",
+    "slug": "sector-30",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 31",
+    "slug": "sector-31",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 32",
+    "slug": "sector-32",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 33",
+    "slug": "sector-33",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 33A",
+    "slug": "sector-33a",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 34",
+    "slug": "sector-34",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 35",
+    "slug": "sector-35",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 36",
+    "slug": "sector-36",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 37",
+    "slug": "sector-37",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 38",
+    "slug": "sector-38",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 38A",
+    "slug": "sector-38a",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 39",
+    "slug": "sector-39",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 40",
+    "slug": "sector-40",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 41",
+    "slug": "sector-41",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 42",
+    "slug": "sector-42",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 43",
+    "slug": "sector-43",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 44",
+    "slug": "sector-44",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 45",
+    "slug": "sector-45",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 46",
+    "slug": "sector-46",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 47",
+    "slug": "sector-47",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 48",
+    "slug": "sector-48",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 49",
+    "slug": "sector-49",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 50",
+    "slug": "sector-50",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 51",
+    "slug": "sector-51",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 52",
+    "slug": "sector-52",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 53",
+    "slug": "sector-53",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 54",
+    "slug": "sector-54",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 55",
+    "slug": "sector-55",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 56",
+    "slug": "sector-56",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 57",
+    "slug": "sector-57",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 58",
+    "slug": "sector-58",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 59",
+    "slug": "sector-59",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 60",
+    "slug": "sector-60",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 61",
+    "slug": "sector-61",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 62",
+    "slug": "sector-62",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 63",
+    "slug": "sector-63",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 64",
+    "slug": "sector-64",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 65",
+    "slug": "sector-65",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 66",
+    "slug": "sector-66",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 67",
+    "slug": "sector-67",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 68",
+    "slug": "sector-68",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 69",
+    "slug": "sector-69",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 70",
+    "slug": "sector-70",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 71",
+    "slug": "sector-71",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 72",
+    "slug": "sector-72",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 73",
+    "slug": "sector-73",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 74",
+    "slug": "sector-74",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 75",
+    "slug": "sector-75",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 76",
+    "slug": "sector-76",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 77",
+    "slug": "sector-77",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 78",
+    "slug": "sector-78",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 79",
+    "slug": "sector-79",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 80",
+    "slug": "sector-80",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 81",
+    "slug": "sector-81",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 82",
+    "slug": "sector-82",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 83",
+    "slug": "sector-83",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 84",
+    "slug": "sector-84",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 85",
+    "slug": "sector-85",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 86",
+    "slug": "sector-86",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 87",
+    "slug": "sector-87",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 88",
+    "slug": "sector-88",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 89",
+    "slug": "sector-89",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 90",
+    "slug": "sector-90",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 91",
+    "slug": "sector-91",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 92",
+    "slug": "sector-92",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 93",
+    "slug": "sector-93",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 93A",
+    "slug": "sector-93a",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 93B",
+    "slug": "sector-93b",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 94",
+    "slug": "sector-94",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 94A",
+    "slug": "sector-94a",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 95",
+    "slug": "sector-95",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 96",
+    "slug": "sector-96",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 97",
+    "slug": "sector-97",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 98",
+    "slug": "sector-98",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 99",
+    "slug": "sector-99",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 100",
+    "slug": "sector-100",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 101",
+    "slug": "sector-101",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 102",
+    "slug": "sector-102",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 104",
+    "slug": "sector-104",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 105",
+    "slug": "sector-105",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 106",
+    "slug": "sector-106",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 107",
+    "slug": "sector-107",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 108",
+    "slug": "sector-108",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 110",
+    "slug": "sector-110",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 112",
+    "slug": "sector-112",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 113",
+    "slug": "sector-113",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 115",
+    "slug": "sector-115",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 116",
+    "slug": "sector-116",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 117",
+    "slug": "sector-117",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 118",
+    "slug": "sector-118",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 119",
+    "slug": "sector-119",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 120",
+    "slug": "sector-120",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 121",
+    "slug": "sector-121",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 122",
+    "slug": "sector-122",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 123",
+    "slug": "sector-123",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 124",
+    "slug": "sector-124",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 125",
+    "slug": "sector-125",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 126",
+    "slug": "sector-126",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 127",
+    "slug": "sector-127",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 128",
+    "slug": "sector-128",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 129",
+    "slug": "sector-129",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 130",
+    "slug": "sector-130",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 131",
+    "slug": "sector-131",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 132",
+    "slug": "sector-132",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 133",
+    "slug": "sector-133",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 134",
+    "slug": "sector-134",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 135",
+    "slug": "sector-135",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 136",
+    "slug": "sector-136",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 137",
+    "slug": "sector-137",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 140",
+    "slug": "sector-140",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 141",
+    "slug": "sector-141",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 142",
+    "slug": "sector-142",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 143",
+    "slug": "sector-143",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 143B",
+    "slug": "sector-143b",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 144",
+    "slug": "sector-144",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 145",
+    "slug": "sector-145",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 146",
+    "slug": "sector-146",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 147",
+    "slug": "sector-147",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 148",
+    "slug": "sector-148",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 149",
+    "slug": "sector-149",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 150",
+    "slug": "sector-150",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 151",
+    "slug": "sector-151",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 152",
+    "slug": "sector-152",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 153",
+    "slug": "sector-153",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 154",
+    "slug": "sector-154",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 155",
+    "slug": "sector-155",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 156",
+    "slug": "sector-156",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 157",
+    "slug": "sector-157",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 158",
+    "slug": "sector-158",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 159",
+    "slug": "sector-159",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 160",
+    "slug": "sector-160",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 161",
+    "slug": "sector-161",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 162",
+    "slug": "sector-162",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 163",
+    "slug": "sector-163",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 164",
+    "slug": "sector-164",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 165",
+    "slug": "sector-165",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 166",
+    "slug": "sector-166",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 167",
+    "slug": "sector-167",
+    "type": "sector"
+  },
+  {
+    "name": "Sector 168",
+    "slug": "sector-168",
+    "type": "sector"
+  },
+  {
+    "name": "Harola",
+    "slug": "harola",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Jhundpura",
+    "slug": "jhundpura",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Naya Bans",
+    "slug": "naya-bans",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Chora Sadatpur",
+    "slug": "chora-sadatpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Atta",
+    "slug": "atta",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Nithari",
+    "slug": "nithari",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Morna",
+    "slug": "morna",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Agahpur",
+    "slug": "agahpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Chhalera",
+    "slug": "chhalera",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Sadarpur",
+    "slug": "sadarpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Baraula",
+    "slug": "baraula",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Hoshiarpur",
+    "slug": "hoshiarpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Gijhaur",
+    "slug": "gijhaur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Bishanpura",
+    "slug": "bishanpura",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Rasulpur Nawada",
+    "slug": "rasulpur-nawada",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Chhajarsi",
+    "slug": "chhajarsi",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Mamura",
+    "slug": "mamura",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Garhi Chaukhandi",
+    "slug": "garhi-chaukhandi",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Basi",
+    "slug": "basi",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Sharfabad",
+    "slug": "sharfabad",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Kakrola",
+    "slug": "kakrola",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Parthla",
+    "slug": "parthla",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Badoli",
+    "slug": "badoli",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Gejha",
+    "slug": "gejha",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Shahdara",
+    "slug": "shahdara",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Hazipur",
+    "slug": "hazipur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Rohillapur",
+    "slug": "rohillapur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Sultanpur",
+    "slug": "sultanpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Gulawli",
+    "slug": "gulawli",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Wazidpur",
+    "slug": "wazidpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Chaprali",
+    "slug": "chaprali",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Jhatta",
+    "slug": "jhatta",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Asudullapur",
+    "slug": "asudullapur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Kondli",
+    "slug": "kondli",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Salarpur",
+    "slug": "salarpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Bhangel",
+    "slug": "bhangel",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Sorkha",
+    "slug": "sorkha",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Raipur Khadar",
+    "slug": "raipur-khadar",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Bakhtawarpur",
+    "slug": "bakhtawarpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Yaqubpur",
+    "slug": "yaqubpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Allhabans",
+    "slug": "allhabans",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Sikandarpur",
+    "slug": "sikandarpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Nalgadha",
+    "slug": "nalgadha",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Mohiyapur",
+    "slug": "mohiyapur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Dalupura",
+    "slug": "dalupura",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Dostpur Mangroli",
+    "slug": "dostpur-mangroli",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Kambakashpur",
+    "slug": "kambakashpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Shahpur Govardhanpur",
+    "slug": "shahpur-govardhanpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Nagli Sakpur",
+    "slug": "nagli-sakpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Har Pal Ki Nangli",
+    "slug": "har-pal-ki-nangli",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Nagli Bahrampur",
+    "slug": "nagli-bahrampur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Garhi Samastpur",
+    "slug": "garhi-samastpur",
+    "type": "village/abadi locality"
+  },
+  {
+    "name": "Jaypee Kosmos",
+    "slug": "jaypee-kosmos",
+    "type": "residential society/township"
+  },
+  {
+    "name": "Purvanchal Royal Park",
+    "slug": "purvanchal-royal-park",
+    "type": "residential society/township"
+  },
+  {
+    "name": "Prateek Stylome",
+    "slug": "prateek-stylome",
+    "type": "residential society/township"
+  },
+  {
+    "name": "Elite Homz",
+    "slug": "elite-homz",
+    "type": "residential society/township"
+  },
+  {
+    "name": "Purvanchal Silver City",
+    "slug": "purvanchal-silver-city",
+    "type": "residential society/township"
+  },
+  {
+    "name": "DASNAC The Jewel",
+    "slug": "dasnac-the-jewel",
+    "type": "residential society/township"
+  },
+  {
+    "name": "Ram Vihar AWHO",
+    "slug": "ram-vihar-awho",
+    "type": "residential society/township"
+  },
+  {
+    "name": "Mahagun Morpheus",
+    "slug": "mahagun-morpheus",
+    "type": "residential society/township"
+  },
+  {
+    "name": "Mahagun Maestro",
+    "slug": "mahagun-maestro",
+    "type": "residential society/township"
+  },
+  {
+    "name": "Arun Vihar",
+    "slug": "arun-vihar",
+    "type": "residential society/township"
+  },
+  {
+    "name": "Jal Vayu Vihar",
+    "slug": "jal-vayu-vihar",
+    "type": "residential society/township"
+  },
+  {
+    "name": "Shramik Kunj",
+    "slug": "shramik-kunj",
+    "type": "residential society/township"
+  },
+  {
+    "name": "NTPC Township",
+    "slug": "ntpc-township",
+    "type": "residential society/township"
+  },
+  {
+    "name": "Kendriya Vihar",
+    "slug": "kendriya-vihar",
+    "type": "residential society/township"
+  }
+]
