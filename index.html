@@ -28,13 +28,40 @@
     @media(max-width:850px){.problem-story{grid-template-columns:1fr}.problem-story:nth-child(even) .story-photo{order:0}.story-photo,.story-photo img{min-height:360px;height:360px}.story-copy{padding:38px 24px}.brand-grid{grid-template-columns:1fr 1fr}.links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:20px;width:100%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero-grid{grid-template-columns:1fr;padding:60px 0}.hero-card{justify-self:start;max-width:520px}.cards{grid-template-columns:1fr 1fr}}
     @media(max-width:560px){.hero{min-height:0}.brand-grid{grid-template-columns:1fr}.story-photo,.story-photo img{min-height:270px;height:270px}.booking-panel{padding:24px 18px}.wrap{width:min(100% - 30px,1160px)}.top .wrap{display:none}.hero-grid{padding:48px 0}.hero p{font-size:15px}.hero-card{padding:22px}.trust-grid{grid-template-columns:1fr;gap:13px}.trust-item{justify-content:flex-start}.cards,.how-grid{grid-template-columns:1fr}section{padding:58px 0}.brand{font-size:16px}.mark{width:38px;height:38px}}
   
-    /* Mobile stability: prevent footer text or decorative layers from causing sideways page movement */
-    html,body{max-width:100%;overflow-x:clip}
-    footer,.foot,.foot-brand,.foot-links,.foot-contact,.foot-contact a,.foot-contact span{min-width:0}
-    .foot-brand p,.foot-contact span,.foot-contact a{overflow-wrap:anywhere;word-break:normal}
-    footer:before{pointer-events:none;max-width:100vw}
-    @media(max-width:760px){.foot{width:100%;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.foot-brand{grid-column:1/-1}.foot-contact{grid-column:1/-1}}
-    @media(max-width:480px){.foot{grid-template-columns:minmax(0,1fr)}.foot-brand,.foot-contact{grid-column:auto}.foot-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    /* Full-page mobile layout stabilizer */
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior-x:none}
+    body{position:relative}
+    img,video,iframe{max-width:100%}
+    .wrap{width:calc(100% - 30px);max-width:1160px}
+    main,header,footer,section,.hero,.problem-stories,.problem-story,.story-copy,.story-photo,.foot,.foot-brand,.foot-links,.foot-contact{min-width:0;max-width:100%}
+    .hero-grid>*,
+    .cards>*,
+    .brand-grid>*,
+    .how-grid>*,
+    .foot>*,
+    .problem-story>*{min-width:0}
+    .hero-card,.service,.brand-card,.booking-panel{max-width:100%;min-width:0}
+    .foot-brand p,.foot-contact span,.foot-contact a,.foot-note,.copy{overflow-wrap:anywhere}
+    footer{overflow:hidden}
+    footer:before{pointer-events:none}
+    .call-float{right:max(10px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));max-width:calc(100vw - 20px)}
+    @keyframes callPulse{0%,100%{box-shadow:0 0 0 0 #ff8a3270,0 9px 30px #0004}50%{box-shadow:0 0 0 10px #ff8a3200,0 9px 30px #0004}}
+    @media(max-width:850px){
+      .hero-grid{grid-template-columns:minmax(0,1fr)}
+      .problem-story{grid-template-columns:minmax(0,1fr)}
+      .brand-grid,.cards,.how-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+      .links{max-width:100%;overflow-x:hidden}
+    }
+    @media(max-width:560px){
+      .wrap{width:calc(100% - 30px)}
+      .hero-grid,.problem-story,.story-copy{min-width:0}
+      .brand-grid,.cards,.how-grid,.trust-grid{grid-template-columns:minmax(0,1fr)}
+      .story-photo,.story-photo img{width:100%;max-width:100%}
+      .call-float{padding:13px 17px;font-size:16px}
+      .foot{grid-template-columns:minmax(0,1fr)}
+      .foot-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+    }
 </style>
 </head>
 <body>
