@@ -1,5 +1,6 @@
 const fs=require('fs'),path=require('path');
 const areas=require('./areas.json');
+const base='https://kitchenchimneysolution.com';
 const out='public'; fs.rmSync(out,{recursive:true,force:true}); fs.mkdirSync(out,{recursive:true});
 fs.copyFileSync('index.html',path.join(out,'index.html'));
 if (fs.existsSync('images')) fs.cpSync('images',path.join(out,'images'),{recursive:true});
@@ -27,8 +28,6 @@ const serviceTips=[
  'For hob ignition concerns, mention whether the spark is absent, intermittent or present without ignition. Do not attempt unsafe gas repairs.',
  'If a burner flame looks abnormal or you smell gas, turn off the appliance and gas supply if safe, ventilate the area, avoid switches/flames and contact the gas supplier or emergency service.'
 ];
-const rawBase=process.env.SITE_URL||process.env.VERCEL_PROJECT_PRODUCTION_URL||process.env.VERCEL_URL||'';
-const base=(rawBase?(rawBase.startsWith('http')?rawBase:'https://'+rawBase):'https://kitchen-chimney-solution-noida-qglc1rpw3.vercel.app').replace(/\/$/,'');
 const urls=[base+'/',base+'/areas/',base+'/contact/',base+'/privacy-policy/',base+'/terms-and-conditions/'];
 for(let i=0;i<areas.length;i++){
  const a=areas[i],name=safe(a.name),dir=path.join(out,'noida',a.slug);fs.mkdirSync(dir,{recursive:true});
