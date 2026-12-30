@@ -27,7 +27,7 @@ const serviceTips=[
 ];
 const rawBase=process.env.SITE_URL||process.env.VERCEL_PROJECT_PRODUCTION_URL||process.env.VERCEL_URL||'';
 const base=rawBase?(rawBase.startsWith('http')?rawBase:'https://'+rawBase).replace(/\\/$/,''):'';
-const urls=[];
+const urls=base?[base+'/',base+'/areas/']:[];
 for(let i=0;i<areas.length;i++){
  const a=areas[i],name=safe(a.name),dir=path.join(out,'noida',a.slug);fs.mkdirSync(dir,{recursive:true});
  const title='Kitchen Chimney Cleaning & Repair in '+a.name+', Noida | Kitchen Chimney Solution';
