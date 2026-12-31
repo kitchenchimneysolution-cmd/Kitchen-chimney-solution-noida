@@ -10,6 +10,9 @@
     { name: 'CATA', key: 'cata', terms: ['cata'] }
   ];
 
+  // Brand personalization is strictly limited to generated Noida locality pages.
+  if (!/^\/noida\/[^/]+\/?$/.test(window.location.pathname)) return;
+
   var params = new URLSearchParams(window.location.search);
   var rawKeyword = params.get('keyword') || params.get('utm_term') || params.get('search_term') || '';
   var keyword = rawKeyword.toLowerCase().replace(/[+_-]+/g, ' ').trim();
@@ -22,16 +25,14 @@
 
   if (!selected) return;
 
-  var pageTitle = selected.name + ' Chimney Cleaning & Repair Service in Noida | Kitchen Chimney Solution';
-  document.title = pageTitle;
+  var currentTitle = document.title;
+  var areaTitle = currentTitle.replace(/^.*? in /, '');
+  document.title = selected.name + ' Chimney Cleaning & Repair Service in ' + areaTitle;
 
   var meta = document.querySelector('meta[name="description"]');
   if (meta) {
     meta.content = selected.name + ' chimney cleaning, repair, gas stove and hob service enquiries in Noida. Share your appliance model and issue with Kitchen Chimney Solution.';
   }
-
-  var homeHeading = document.querySelector('.billboard-message h1');
-  if (homeHeading) homeHeading.textContent = selected.name.toUpperCase() + ' CHIMNEY SERVICE';
 
   var areaHeading = document.querySelector('main .hero h1');
   if (areaHeading) {
@@ -47,7 +48,7 @@
     }
   });
 
-  var host = document.querySelector('.billboard-screen') || document.querySelector('.hero .tag');
+  var host = document.querySelector('main .hero .tag');
   if (host && !document.querySelector('.dynamic-brand-chip')) {
     var chip = document.createElement('span');
     chip.className = 'dynamic-brand-chip';
