@@ -36,9 +36,7 @@
   var areaHeading = document.querySelector('main .hero h1');
   if (areaHeading) {
     var originalHeading = areaHeading.textContent.trim();
-    if (!/^' + 'PLACEHOLDER' + '$/.test(originalHeading)) {
-      areaHeading.textContent = selected.name + ' ' + originalHeading.replace(/^.*?(?=Chimney|Kitchen)/i, '');
-    }
+    areaHeading.textContent = selected.name + ' ' + originalHeading.replace(/^.*?(?=Chimney|Kitchen)/i, '');
   }
 
   document.querySelectorAll('.brand-pill').forEach(function (el) {
