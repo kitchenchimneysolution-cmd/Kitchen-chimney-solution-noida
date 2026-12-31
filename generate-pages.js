@@ -3,6 +3,7 @@ const areas=require('./areas.json');
 const base='https://kitchenchimneysolution.com';
 const out='public'; fs.rmSync(out,{recursive:true,force:true}); fs.mkdirSync(out,{recursive:true});
 fs.copyFileSync('index.html',path.join(out,'index.html'));
+fs.copyFileSync('brand-logic.js',path.join(out,'brand-logic.js'));
 if (fs.existsSync('images')) fs.cpSync('images',path.join(out,'images'),{recursive:true});
 for (const page of ['contact','privacy-policy','terms-and-conditions']) { fs.mkdirSync(path.join(out,page),{recursive:true}); fs.copyFileSync(path.join('pages',page+'.html'),path.join(out,page,'index.html')); }
 const brands=['Häfele','Siemens','KAFF','Faber','Elica','CATA'];
