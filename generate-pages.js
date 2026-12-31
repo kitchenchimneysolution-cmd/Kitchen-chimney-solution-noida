@@ -1,6 +1,6 @@
 const fs=require('fs'),path=require('path');
 const areas=require('./areas.json');
-const base='https://kitchenchimneysolution.com';
+const base='https://www.kitchenchimneysolution.com';
 const out='public'; fs.rmSync(out,{recursive:true,force:true}); fs.mkdirSync(out,{recursive:true});
 fs.copyFileSync('index.html',path.join(out,'index.html'));
 fs.copyFileSync('brand-logic.js',path.join(out,'brand-logic.js'));
