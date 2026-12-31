@@ -95,7 +95,16 @@
     .hero-grid{width:min(1160px,calc(100% - 40px));margin-inline:auto;flex:0 0 auto}
     .hero-animation-stage{flex:0 0 auto}
     @media(max-width:560px){.hero-grid{width:calc(100% - 30px)}}
-  </style>
+  
+    /* Billboard is the main animated H1 inside the hero title position */
+    .billboard-message h1{margin:0;font:900 clamp(16px,2.8vw,27px)/1.08 Manrope,sans-serif;letter-spacing:.01em;color:#ffdf59;text-shadow:0 2px 0 #9c570d,0 0 14px #ffbd36a8}
+    .hero-grid{grid-template-columns:1fr .8fr}
+    .hero-grid>div:first-child .hero-animation-stage{max-width:640px;margin:8px 0 18px}
+    .hero-grid>div:first-child .billboard-frame{width:100%}
+    .hero-grid>div:first-child .express-train{animation-duration:11s}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-grid>div:first-child .hero-animation-stage{max-width:100%}}
+    @media(max-width:560px){.hero-grid>div:first-child .hero-animation-stage{margin:0 0 15px}.billboard-message h1{font-size:clamp(15px,4.4vw,21px)}}
+</style>
 </head>
 <body>
   <header><div class="wrap nav">
@@ -108,7 +117,16 @@
     <section class="hero"><div class="hero-slideshow" aria-hidden="true"><span class="hero-slide"></span><span class="hero-slide"></span><span class="hero-slide"></span><span class="hero-slide"></span></div><div class="wrap hero-grid">
       <div>
         <div class="eyebrow"><span class="dot"></span> Noida · Kitchen appliance care</div>
-        <h1 class="hero-title"><span class="hero-title-line">KITCHEN CHIMNEY</span><span class="hero-title-line">CLEANING &amp; REPAIR</span><span class="hero-title-line">SERVICE IN NOIDA</span></h1>
+        <div class="hero-animation-stage" aria-label="Express train passing a rotating Kitchen Chimney Solution advertising billboard">
+      <div class="billboard-frame"><div class="billboard-screen">
+        <div class="billboard-message"><h1>KITCHEN CHIMNEY SOLUTION</h1><span>TRUSTED KITCHEN APPLIANCE CARE · NOIDA</span></div>
+        <div class="billboard-message"><h1>CHIMNEY CLEANING &amp; REPAIR</h1><span>FILTER · MOTOR · SUCTION · MAINTENANCE</span></div>
+        <div class="billboard-message"><h1>GAS STOVE &amp; HOB SERVICE</h1><span>CALL NOW · SHARE YOUR NOIDA SECTOR</span></div>
+      </div></div>
+      <div class="billboard-post left"></div><div class="billboard-post right"></div>
+      <div class="rail-bed"></div>
+      <div class="express-train" aria-hidden="true"><div class="loco"><i class="loco-roof"></i><i class="loco-light"></i><i class="train-smoke"></i></div><div class="coach"></div><div class="coach"></div><div class="coach"></div></div>
+    </div>
         <p>Chimney cleaning, maintenance and repair enquiries, along with gas stove and built-in hob service. Tell us your appliance brand, model and Noida sector to discuss availability.</p>
         <div class="actions"><a class="btn" href="tel:+918920372905"><span aria-hidden="true">☎</span> Call Now</a><button class="btn secondary book-btn" type="button" data-book>Request Service Details</button></div>
         <div class="hero-note">Independent service provider · Service availability confirmed before booking.</div>
@@ -117,16 +135,7 @@
         <div class="quick-list"><div class="quick"><i>✦</i> Chimney cleaning</div><div class="quick"><i>⚙</i> Chimney repair</div><div class="quick"><i>♨</i> Gas stove & hob service</div></div>
       </aside>
     </div>
-    <div class="hero-animation-stage" aria-label="Express train passing a rotating Kitchen Chimney Solution advertising billboard">
-      <div class="billboard-frame"><div class="billboard-screen">
-        <div class="billboard-message"><strong>KITCHEN CHIMNEY SOLUTION</strong><span>TRUSTED KITCHEN APPLIANCE CARE · NOIDA</span></div>
-        <div class="billboard-message"><strong>CHIMNEY CLEANING &amp; REPAIR</strong><span>FILTER · MOTOR · SUCTION · MAINTENANCE</span></div>
-        <div class="billboard-message"><strong>GAS STOVE &amp; HOB SERVICE</strong><span>CALL NOW · SHARE YOUR NOIDA SECTOR</span></div>
-      </div></div>
-      <div class="billboard-post left"></div><div class="billboard-post right"></div>
-      <div class="rail-bed"></div>
-      <div class="express-train" aria-hidden="true"><div class="loco"><i class="loco-roof"></i><i class="loco-light"></i><i class="train-smoke"></i></div><div class="coach"></div><div class="coach"></div><div class="coach"></div></div>
-    </div></section>
+    </section>
     <div class="trust"><div class="wrap trust-grid"><div class="trust-item"><b>✓</b> Noida-focused service</div><div class="trust-item"><b>✓</b> Multiple appliance brands</div><div class="trust-item"><b>✓</b> Call for service enquiry</div></div></div>
 <section class="problem-stories" id="common-problems">
   <article class="problem-story"><div class="story-photo"><img src="/images/photo-2.jpg" alt="Kitchen chimney cleaning and filter care"></div><div class="story-copy"><div class="kicker">Regular maintenance</div><h2>Kitchen Chimney Cleaning</h2><p>Cooking ke dauran chimney filters aur inner surfaces par tel aur grease jama ho sakta hai. Regular cleaning se airflow ko maintain karne mein madad milti hai. Cleaning se pehle filter type aur appliance model check karna zaroori hai.</p><button class="btn book-btn" type="button" data-book data-issue="Chimney cleaning">Book Cleaning</button></div></article>
