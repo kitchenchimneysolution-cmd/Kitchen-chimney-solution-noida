@@ -8,6 +8,15 @@ if (fs.existsSync('images')) fs.cpSync('images',path.join(out,'images'),{recursi
 for (const page of ['contact','privacy-policy','terms-and-conditions']) { fs.mkdirSync(path.join(out,page),{recursive:true}); fs.copyFileSync(path.join('pages',page+'.html'),path.join(out,page,'index.html')); }
 const brands=['Häfele','Siemens','KAFF','Faber','Elica','CATA'];
 const safe=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const homepagePath=path.join(out,'index.html');
+let homepage=fs.readFileSync(homepagePath,'utf8');
+const areaLinks=areas.map(a=>'<a class="area" href="/noida/'+a.slug+'/">'+safe(a.name)+'</a>').join('');
+const areaDirectory='<section class="areas" id="all-noida-areas"><div class="wrap"><div class="section-head"><div class="kicker">Browse locations</div><h2>All '+areas.length+' Noida service areas</h2><p>Choose your sector or locality to view its kitchen appliance service information.</p></div><details class="area-directory"><summary>Browse all Noida sectors and localities</summary><div class="area-grid">'+areaLinks+'</div></details></div></section>';
+const homeMarker='    <section><div class="wrap"><div class="section-head"><div class="kicker">How it works';
+if(!homepage.includes(homeMarker)) throw new Error('Homepage insertion point not found; no change made.');
+homepage=homepage.replace(homeMarker,areaDirectory+'\\n'+homeMarker);
+fs.writeFileSync(homepagePath,homepage);
+
 const copy=[
  'Share the appliance model, age if known and symptoms so the correct service requirement can be discussed before a visit.',
  'For routine upkeep, explain when the chimney was last cleaned and whether filters or the oil collector need attention.',
